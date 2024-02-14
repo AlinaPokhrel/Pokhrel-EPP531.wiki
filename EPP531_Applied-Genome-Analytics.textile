@@ -41,6 +41,13 @@ echo "299+227" | bc ; 526
 #19 There was a flaw either in counting positive (+) or negative (-) strands as total number of genes was 525 but summing the positive and negative strands gave 526. The #16 and #17 step counted the number of "+" and "-" in whole file, but the strand information is on only on the fourth column. As we peek into the file, we can see that there was a problem in column five of the file 'mgGenes.txt'.So, to cut the column five to find out if there is any "+" or "-" sign in this column, following code was run:
 cut -f 5 mgGenes.txt|grep "+" ; there were no extra "+"
 cut -f 5 mgGenes.txt|grep "-" ; rpmG-2 and polC-2
+#20 The file 'mgGenes.txt' was then edited in nano text editor to correct the flaw 
+#21 The "+" genes were extracted into a new file  called 'Plus_genes.txt' excluding the gene names i.e. excluding column 5
+cut -f 1-4 mgGenes.txt |grep "+" > Plus_genes.txt
+#22 The "-" genes were extracted into a new file  called 'Minus_genes.txt' excluding the gene names i.e. excluding column 5
+cut -f 1-4 mgGenes.txt |grep "-" > Minus_genes.txt
+#23 To extract line 250 from the file 'mgGenes.txt'
+head -n 250 mgGenes.txt|tail -n1 ; MG_228	274653	275135	+	dhfR
 
 
 
