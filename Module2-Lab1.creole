@@ -18,3 +18,12 @@ apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sass
 bedtools bamtofastq -i m84109_240206_204137_s2.hifi_reads.bc2017.bam -fq sassafras_bedtools_HiFI_reads.fq
 samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtools_HiFI_reads.fq
 
+/sphinx_local/software/hifiasm/hifiasm \
+-o Sassafras_V1.0_with_Hi-C \
+-t 10 \
+-s 0.5
+--hg-size 1700m \
+--h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
+--h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
+Sassafras_DS_90x.fastq \
+>& hifiasm_90XoutputAP.txt
