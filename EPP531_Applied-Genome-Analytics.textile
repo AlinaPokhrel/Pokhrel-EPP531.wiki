@@ -1,18 +1,30 @@
 Lab 1:05-02-2024
 #1 created a new screen named "LAB_1"
+```
 screen -S LAB_1
+```
 #2 Created a new directory named "Commandline_Lab"
+```
 mkdir Commandline_Lab
+```
 #3 changed into the directory 'Commandline_Lab'
+```
 cd Commandline_Lab
+```
 #4 Checked the content of the directory
+```
 ls; ls-all; ls -a
+```
 #5 Created a text file named 'Text_1.txt' and wrote 'welcome to Applied Genome Analytics' into it
+```
 nano Text_1.txt
+```
 welcome to Applied Genome Analytics
 control+x, y
 #6 Renamed the file 'Text_1.txt' to 'Myfile_1.txt'
+```
 mv Text_1.txt Myfile_1.txt
+```
 #7 Exported the file 'Myfile_1.txt' from Sphinx to local computer desktop
 In a new terminal:
 scp apokhrel@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/Pokhrel/Commandline_Lab/Myfile_1.txt /Users/alinapokhrel/desktop
