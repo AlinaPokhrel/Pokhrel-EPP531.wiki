@@ -29,3 +29,5 @@ python remove_contigs_by_name.py FinalAlignment_list.txt assembly_finalfiltered.
 ```
 busco -i /pickett_sphinx/projects/EPP531_AGA/Pokhrel/MT_CP_removal/assembly_finalfiltered.fasta -m genome -l embryophyta -c 5 -o ./MT_CP_removal/busco_finalresults
 ```
+Busco results:
+<img width="1512" alt="Screenshot 2024-03-27 at 1 19 46 AM" src="https://github.com/AlinaPokhrel/Pokhrel-EPP531/assets/158349507/f071ff89-dd7f-4cd5-822f-1b82c27b70d2">
