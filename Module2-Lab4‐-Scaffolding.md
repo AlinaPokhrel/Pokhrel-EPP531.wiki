@@ -32,7 +32,7 @@ cd restriction_sites/
 python /pickett_shared/software/juicer-1.6/misc/generate_site_positions.py DpnII filteredsassafrass_hap1.p_ctg ../references/assembly_finalfiltered.fasta
 ```
 ```
-awk 'BEGIN{OFS="\t"}{print $1, $NF}' sassafrass_hap1.p_ctg_DpnII.txt > filteredsassafrass_hap1.p_ctg_DpnII.chrom.sizes
+awk 'BEGIN{OFS="\t"}{print $1, $NF}' filteredsassafrass_hap1.p_ctg_DpnII.txt > filteredsassafrass_hap1.p_ctg_DpnII.chrom.sizes
 cd ..
 ```
 ```
