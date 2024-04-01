@@ -46,9 +46,9 @@ cd ..
 ```
 Running bash script
 ```
-bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
+bash /pickett_shared/software/juicer-1.6/CPU/juicer.sh \
         -g filteredsassafrass_hap1.p_ctg \
-        -D /pickett_shared/software/juicer-1.6/AWS/ \
+        -D -D /pickett_shared/software/juicer-1.6/CPU/ \
         -t 10 \
         -d /pickett_sphinx/projects/EPP531_AGA/Pokhrel/Juicer/ \
         -z ./hap1/references/assembly_finalfiltered.fasta \
