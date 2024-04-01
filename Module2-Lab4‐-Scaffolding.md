@@ -50,8 +50,8 @@ bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
         -g filteredsassafrass_hap1.p_ctg \
         -D /pickett_shared/software/juicer-1.6/AWS/ \
         -t 10 \
-        -d /pickett_sphinx/projects/EPP531_AGA/Pokhrel/Juicer/hap1/ \
-        -z ./references/references/assembly_finalfiltered.fasta \
+        -d /pickett_sphinx/projects/EPP531_AGA/Pokhrel/Juicer/ \
+        -z ./hap1/references/assembly_finalfiltered.fasta \
         -p ./restriction_sites/filteredsassafrass_hap1.p_ctg_DpnII.chrom.sizes \
         -y ./restriction_sites/filteredsassafrass_hap1.p_ctg_DpnII.txt
 ```
