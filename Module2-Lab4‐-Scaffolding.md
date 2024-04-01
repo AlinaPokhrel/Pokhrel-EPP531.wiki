@@ -44,7 +44,7 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/Pokhrel/HiFiasm_troubleshoot/salbidum0
 ln -s /pickett_sphinx/projects/EPP531_AGA/Pokhrel/HiFiasm_troubleshoot/salbidum01_1334141_S3HiC_R2.fastq.gz .
 cd ..
 ```
-Running Juicer 
+Running bash script
 ```
 bash /pickett_shared/software/juicer-1.6/AWS/scripts/juicer.sh \
         -g filteredsassafrass_hap1.p_ctg \
