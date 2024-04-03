@@ -13,7 +13,7 @@ mkdir references
 cd references/
 ```
 ```
-ln -s ln -s /pickett_sphinx/projects/EPP531_AGA/Pokhrel/MT_CP_removal/assembly_finalfiltered.fasta.
+ln -s /pickett_sphinx/projects/EPP531_AGA/Pokhrel/MT_CP_removal/assembly_finalfiltered.fasta.
 ```
 ```
 spack load /be6uuqp
