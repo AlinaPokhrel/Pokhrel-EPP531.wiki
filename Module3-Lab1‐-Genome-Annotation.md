@@ -10,7 +10,7 @@ Input Data: Redbud Genome
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Genome_Hap2.fasta .
 ```
 Building Database
-# Load the right Perl
+### Load the right Perl
 ```
 spack load /ajwoixl
 ```
