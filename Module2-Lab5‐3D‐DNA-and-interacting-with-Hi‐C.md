@@ -67,6 +67,7 @@ singularity exec -B $PWD /sphinx_local/images/syri_1.6.3--py38hdbdd923_2.sif syr
 make a text file to name Fasta files
 ```
 nano genomes.txt
+```
 "Genome.txt" file format
 
 hap1_subset_9.fa        Hap1_Chr09
