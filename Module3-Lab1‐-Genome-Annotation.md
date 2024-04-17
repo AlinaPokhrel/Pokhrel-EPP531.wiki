@@ -38,3 +38,10 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 Redbud_chr_all.fasta \
 >& Redbud_1.0.0_RMasker.out
 ```
+
+STAR \
+        --runMode genomeGenerate \
+        --genomeDir Hap1 \
+        --genomeSAindexNbases 13 \
+        --genomeFastaFiles Redbud_Genome_Hap2.fasta.masked \
+        --runThreadN 3
