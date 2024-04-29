@@ -38,10 +38,49 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 Redbud_chr_all.fasta \
 >& Redbud_1.0.0_RMasker.out
 ```
+Download RNAseq Data from NCBI
+Make a SRR-accession list .txt file
 
+ERR706845
+SRR1909126
+SRR1909127
+SRR957672
+Downloading SRAs from NCBI
+```
+spack load sratoolkit
+
+for i in $(cat srr_accessions.txt);
+do
+    prefetch $i && fasterq-dump $i
+done
+```
+Merged all the fastq files in their respective pairs and compressed them i.e. single-ends together and paired-ends together
+STAR index the masked genome
+Copy/softlink the masked genome to current directory
+```
+cp /pickett_sphinx/projects/EPP531_AGA/Pokhrel/Mapping/Redbud_Genome_Hap2.fasta.masked
+```
+Run STAR
+```
+spack load star
 STAR \
         --runMode genomeGenerate \
         --genomeDir Hap1 \
         --genomeSAindexNbases 13 \
         --genomeFastaFiles Redbud_Genome_Hap2.fasta.masked \
         --runThreadN 3
+```
+STAR Mapping RNAseq Data
+```
+STAR \
+        --genomeDir Hap1 \
+        --readFilesIn Redbud_rnaseq_1.fastq.gz Redbud_rnaseq_2.fastq.gz \
+        --readFilesCommand zcat \
+        --outFileNamePrefix Redbud_Hap1-rna_ \
+        --outSAMtype BAM SortedByCoordinate \
+        --outSAMstrandField intronMotif \
+        --limitBAMsortRAM 107374182400 \
+        --runThreadN 10 \
+
+>& star_hap1.out
+```
