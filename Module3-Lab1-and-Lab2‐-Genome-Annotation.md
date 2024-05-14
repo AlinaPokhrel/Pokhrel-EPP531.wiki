@@ -55,7 +55,9 @@ do
 done
 ```
 Merged all the fastq files in their respective pairs and compressed them i.e. single-ends together and paired-ends together
+
 STAR index the masked genome
+
 Copy/softlink the masked genome to current directory
 ```
 cp /pickett_sphinx/projects/EPP531_AGA/Pokhrel/Mapping/Redbud_Genome_Hap2.fasta.masked
