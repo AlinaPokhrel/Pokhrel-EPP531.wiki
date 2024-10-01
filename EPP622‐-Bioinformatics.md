@@ -1,6 +1,0 @@
-EPP622 Fall2024 course!
-
-
-Test2:
-1. Created soft link to the raw data
-\ ln -s /pickett_sphinx/teaching/EPP622_2024/test2/raw_data .
